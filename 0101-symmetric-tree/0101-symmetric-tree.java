@@ -14,15 +14,14 @@
  * }
  */
 class Solution {
-    public boolean f(TreeNode a,TreeNode b){
-        if(a==null&&b==null) return true;
-        if(a==null||b==null) return false;
-        if(a.val!=b.val) return false;
-        return f(a.right,b.left)&&f(a.left,b.right);
+    public boolean f(TreeNode rootA,TreeNode rootB){
+        if(rootA==null&&rootB==null) return true;
+        if((rootA==null&&rootB!=null)||(rootB==null&&rootA!=null)||rootA.val!=rootB.val) return false;
+        boolean a=f(rootA.left,rootB.right);
+        boolean b=f(rootA.right,rootB.left);
+        return a&&b;
     }
     public boolean isSymmetric(TreeNode root) {
-        if(root.left==null&&root.right==null) return true;
-        if(root.left==null||root.right==null) return false;
         return f(root.left,root.right);
     }
 }
