@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Son7c/DSA-Java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Son7c/DSA-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Son7c/DSA-Java/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/Son7c/DSA-Java/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/Son7c/DSA-Java/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Son7c/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Son7c/DSA-Java/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -805,6 +806,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Son7c/DSA-Java/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Son7c/DSA-Java/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Son7c/DSA-Java/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/Son7c/DSA-Java/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/Son7c/DSA-Java/tree/master/0191-number-of-1-bits) |
 | [0260-single-number-iii](https://github.com/Son7c/DSA-Java/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Son7c/DSA-Java/tree/master/0268-missing-number) |
