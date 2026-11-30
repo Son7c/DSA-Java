@@ -1,19 +1,18 @@
 class Solution {
     public int[] singleNumber(int[] nums) {
         int xor=0;
-        for(int i:nums) xor^=i;
-        int count=0;
+        for(int num:nums) xor^=num;
+        int k=0;
         while(true){
             if((xor&1)==1) break;
             xor=xor>>1;
-            count++;
+            k++;
         }
         int setBucket=0,unsetBucket=0;
-        for(int i:nums){
-            if((i>>count&1)==1) setBucket^=i;
-            else unsetBucket^=i;
+        for(int num:nums){
+            if((num>>k&1)==1) setBucket^=num;
+            else unsetBucket^=num;
         }
-        int[] ans=new int[]{setBucket,unsetBucket};
-        return ans;
+        return new int[]{setBucket,unsetBucket};
     }
 }
