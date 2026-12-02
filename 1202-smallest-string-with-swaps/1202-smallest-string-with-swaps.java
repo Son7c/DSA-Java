@@ -35,6 +35,7 @@ class Solution {
     }
     public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
         int n=s.length();
+        int[] ptr=new int[n];
         DSU dsu=new DSU(n);
 
         for (List<Integer> pair : pairs) {
@@ -48,6 +49,7 @@ class Solution {
             if(!map.containsKey(par)) map.put(par,new ArrayList<>());
             map.get(par).add(s.charAt(i));
         }
+        
 
         for(int key:map.keySet()){
             Collections.sort(map.get(key));
@@ -58,8 +60,8 @@ class Solution {
         for(int i=0;i<n;i++){
             int par=dsu.find(i);
             List<Character> temp=map.get(par);
-            sb.append(temp.getFirst());
-            temp.removeFirst();
+            sb.append(temp.get(ptr[par]));
+            ptr[par]++;
         }
         return sb.toString();
     }
