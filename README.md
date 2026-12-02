@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Son7c/DSA-Java/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Son7c/DSA-Java/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Son7c/DSA-Java/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/Son7c/DSA-Java/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/Son7c/DSA-Java/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Son7c/DSA-Java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/Son7c/DSA-Java/tree/master/0216-combination-sum-iii) |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Son7c/DSA-Java/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Son7c/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Son7c/DSA-Java/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Son7c/DSA-Java/tree/master/0204-count-primes) |
 | [0224-basic-calculator](https://github.com/Son7c/DSA-Java/tree/master/0224-basic-calculator) |
 | [0268-missing-number](https://github.com/Son7c/DSA-Java/tree/master/0268-missing-number) |
 | [0282-expression-add-operators](https://github.com/Son7c/DSA-Java/tree/master/0282-expression-add-operators) |
@@ -1009,6 +1011,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Son7c/DSA-Java/tree/master/0204-count-primes) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Son7c/DSA-Java/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Son7c/DSA-Java/tree/master/3483-unique-3-digit-even-numbers) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Son7c/DSA-Java/tree/master/3751-total-waviness-of-numbers-in-range-i) |
@@ -1065,6 +1068,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Son7c/DSA-Java/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/Son7c/DSA-Java/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
@@ -1082,4 +1086,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Son7c/DSA-Java/tree/master/1201-ugly-number-iii) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Son7c/DSA-Java/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Son7c/DSA-Java/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Son7c/DSA-Java/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
