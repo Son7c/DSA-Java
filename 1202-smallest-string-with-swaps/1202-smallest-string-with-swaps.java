@@ -20,6 +20,7 @@ class Solution {
 
         public void union(int u,int v){
             int pu=find(u),pv=find(v);
+            if (pu == pv) return;
 
             if (rank[pu]<rank[pv]){
                 parent[pu]=parent[pv];
@@ -53,6 +54,7 @@ class Solution {
         }
 
         StringBuilder sb=new StringBuilder();
+
         for(int i=0;i<n;i++){
             int par=dsu.find(i);
             List<Character> temp=map.get(par);
